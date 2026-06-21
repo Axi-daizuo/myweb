@@ -1,0 +1,19 @@
+{
+    "swiperlist": [
+        {
+            "img": "images/recipe_1.jpg"
+        },
+        {
+            "img": "images/recipe_2.jpg"
+        },
+        {
+            "img": "images/recipe_3.jpg"
+        },
+        {
+            "img": "images/recipe_4.jpg"
+        },
+        {
+            "img": "images/recipe_5.jpg"
+        }
+    ]
+}

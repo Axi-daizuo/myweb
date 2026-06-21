@@ -1,0 +1,16 @@
+{
+    "userlist":[
+        {
+            "name":"admin",
+            "password":"123456"
+        },
+         {
+            "name":"admin2",
+            "password":"123456"
+        },
+         {
+            "name":"admin3",
+            "password":"123456"
+        }
+    ]
+}
